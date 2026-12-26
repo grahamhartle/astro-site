@@ -1,5 +1,5 @@
 {
   "name": "astro-site",
   "compatibility_date": "2026-12-17",
-  "main": "./src/index.ts"
+  "main": "/src/index.ts"
 }
